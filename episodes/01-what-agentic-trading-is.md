@@ -69,9 +69,9 @@ Please interview me, one question at a time, and wait for each answer:
 4. Have I ever used a terminal, GitHub, Python or an AI coding agent? (yes / no for each)
 
 Then give me:
-- A one-page plan for the 22 episodes, matched to my answers, with what I'll have after each phase:
-  Phase 1 setup (episodes 1-5), Phase 2 my data (6-9), Phase 3 my machine (10-13),
-  Phase 4 my cockpit (14-19), Phase 5 sim and prop firm (20-22).
+- A one-page plan for the 25 episodes, matched to my answers, with what I'll have after each phase:
+  Phase 1 setup (episodes 1-5), Phase 2 my data and finding an edge (6-10), Phase 3 my machine (11-14),
+  Phase 4 my cockpit (15-21), Phase 5 sim, AI paper traders and prop firm (22-25).
 - The 10 words in plain English with one everyday comparison each:
   terminal, folder, Python, GitHub, AI agent, Claude Code, T3 Code, market data, simulation, prop firm.
 - My safety rules, written as a short list I can keep:
