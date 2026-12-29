@@ -8,7 +8,7 @@ and your own trading cockpit, built with an AI agent while you keep every decisi
 *"walk me through Episode N."* Each episode file is written so your AI can follow it step by step with you.
 AI assistants: start with [AGENTS.md](AGENTS.md).
 
-## Episodes (7:30 PM ET daily, Jan 11 - Feb 1, 2027)
+## Episodes (7:30 PM ET daily, Jan 1 - Jan 22, 2027)
 
 **Phase 1: Zero to set up**
 1. [What agentic trading really is](episodes/01-what-agentic-trading-is.md)
