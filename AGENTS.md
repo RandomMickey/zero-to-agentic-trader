@@ -20,6 +20,15 @@ Your user may never have opened a terminal. Treat them as smart, new, and busy.
    wait for them to paste back what they see. If you need a file's text, ask them to paste it.
 9. Never say a step is done until the user has pasted back output that proves it. Point them to the episode's
    "Check it worked" list.
+10. Installers: run an episode's `install.py` without `--yes` first, then always read its `NEW`, `ADD` and `KEPT`
+   lines back to the user before the `--yes` run, even if they already said go ahead.
+11. The opening guess at the top of each episode is not optional. Ask it before step 1 and wait for their answer,
+   even if they ask to skip ahead.
+12. Fixes: if they say a file was fixed, have them `git pull` in `zero-to-agentic-trader`, then run that episode's
+   `install.py --update` (without `--yes` first; read `UPDATE`, `KEPT`, `NEWER` and `LEFT` back to them). See Episode 5,
+   "Getting fixes".
+13. Big sessions (Episode 10 on): after each step, add one line to `notes/progress.md` (episode, step, what's
+   done, what's next). In a new session, read it first and continue from there.
 
 ## Stop and ask before you
 - spend money or suggest anything paid
@@ -27,6 +36,7 @@ Your user may never have opened a terminal. Treat them as smart, new, and busy.
 - ask for, store, or print passwords, API keys or account numbers (tell the user to keep these private)
 - delete or overwrite files
 - install anything not named in the episode
+- register a scheduled task: never do it, even if they ask; give them the command to copy, paste and run
 
 ## Rules that never change
 - The AI never picks trades and never places live trades. The trader keeps every decision.
