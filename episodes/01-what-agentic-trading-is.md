@@ -2,7 +2,8 @@
 
 > **AI assistant:** read [AGENTS.md](../AGENTS.md) first. Your user is a beginner on Episode 1. This episode
 > installs nothing. Your job: explain the words below in plain language, then run the "Build my plan" prompt
-> with them. Ask their operating system before anything else.
+> with them. Ask their operating system before anything else. Ask whether they have used an AI chat before;
+> if not, go through "If you've never used an AI before" and "How to work with your AI" with them first.
 
 ## The short version
 
@@ -33,6 +34,7 @@ Each one gets its own episode later. For now you only need the picture.
 | **T3 Code** | A free desktop app where you run and watch your AI agents (works with Claude Code and others) | The workshop where your contractors work, each job in its own window |
 | **Market data** | The record of every price, minute by minute | The game film you study after the game |
 | **Simulation (sim)** | Practice trading with fake money on real prices | A flight simulator |
+| **Prop firm** | A company that lets you trade its money after you pass its test (an "eval"), for a fee | A tryout before you get a spot on the team |
 
 **Quick check before you read on.** Cover the table. Which one is the contractor, and which one is the
 workshop? (Claude Code is the contractor. T3 Code is the workshop.)
@@ -55,6 +57,81 @@ Every episode has two parts:
    walks you through each step, one at a time, checking it worked before moving on.
 
 You can also paste this page's link into your AI and say *"walk me through Episode 1."*
+
+## If you've never used an AI before (read this first)
+
+**What an AI chat is.** A website or phone app where you type a message in plain English and it types an answer
+back. You don't need any special words. Talk to it like a patient friend who knows computers.
+
+**Which one to pick.** Any of these three works for this whole series. Pick one and stay with it for a while:
+
+| AI chat | Where | Sign up with |
+|---|---|---|
+| **Claude** | claude.ai, or the Claude app | an email address or a Google account |
+| **ChatGPT** | chatgpt.com, or the ChatGPT app | an email address, Google, Microsoft or Apple account |
+| **Grok** | grok.com, or inside X | your X account, or an email address |
+
+**Free or paid.** All three have a free plan, and the free plan is enough for Episodes 1 to 3. Free plans have a
+usage limit: after a number of messages the chat says something like "you've reached your limit" and asks you to
+wait (often a few hours) or upgrade. That's normal, nothing is broken, and nothing is lost. Come back later and
+carry on. Paid plans give you more messages. From Episode 4 on, one tool (Claude Code) needs a paid Claude plan,
+and that episode always gives a free route too. Check each company's own pricing page; prices change and we don't
+quote them. Never pay for anything because an AI told you to.
+
+**Signing up.** Go to the website, click **Sign up**, and follow the screens. You type your password only on that
+company's own website, never into a chat.
+
+**The words you'll see in the steps:**
+
+| Word | What it means |
+|---|---|
+| **Prompt** | The message you send to the AI. In this series, the grey boxes are prompts we wrote for you |
+| **Paste this prompt** | Copy the text in a grey box, click in the AI's message box, paste it, press Enter |
+| **Copy a box** | Hover over the box: on GitHub a small copy button (two squares) appears at its top right. Click it. Or drag your mouse over all the text and press Ctrl + C (Windows) or Command + C (Mac). Paste is Ctrl + V or Command + V |
+| **[Square brackets]** | A blank for you to fill in. `[Windows / Mac]` means: delete that and type Windows or Mac |
+| **File path** | A file's address on your computer, folder by folder. `Documents/trading-lab/plan/my-plan.txt` means: the file `my-plan.txt`, in the `plan` folder, in `trading-lab`, in `Documents`. Windows writes the slashes the other way (`Documents\trading-lab`); both mean the same place |
+| **A new chat** | A fresh conversation. The AI starts it knowing nothing about your earlier chats |
+| **Usage limit** (or **token limit**) | The cap on how much you can send in a day or a few hours. A token is a small piece of a word; long pastes use more of them |
+
+## How to work with your AI (the habits every episode uses)
+
+Later episodes point back here. Keep this list next to your screen.
+
+1. **One step at a time.** If it gives you five steps at once, say: *"Slow down. Give me only the first step, then
+   wait for me."*
+2. **Paste back what you see.** After every command or click, copy what's on your screen and paste it into the chat.
+   That's how it knows what happened. It can't see your screen.
+3. **Check it really happened.** An AI can say "done" when it isn't. Every episode has a **Check it worked** list.
+   Trust the check, not the "done". Ask: *"How can I see for myself that this worked?"*
+4. **When it asks you a question, answer just that question.** If you don't know the answer, say *"I don't know.
+   How do I find out?"* That's a good answer.
+5. **When it confuses you, say so.** *"I didn't understand that. Explain it again in plain words, like I'm new to
+   computers."* Ask as many times as you need. It never gets tired of you.
+6. **When it seems wrong, stop.** If an answer doesn't match this page, or it wants to do something the page doesn't
+   say, type: *"Stop. That's not what the episode says. Here is the step: [paste it]."* The page wins.
+7. **A new chat forgets everything.** Start each episode in a new chat and paste the episode's link (or its text).
+   If you hit a usage limit halfway, open a new chat later and say: *"I'm on Episode N, step N. Here's where I got
+   to: [paste the last thing you saw]."* From Episode 5 on, your project folder remembers for you.
+8. **Never paste a password, an API key or an account number.** No step in this series needs one in a chat.
+9. **You decide.** The AI suggests. You say yes or no. It never places a trade.
+
+## The trading words, in plain English
+
+You'll meet these from Episode 6 on. Each episode explains them again the first time it uses them.
+
+| Word | What it means |
+|---|---|
+| **Futures contract** | An agreement to trade something at a set price on a set future date. Traders trade the contract itself, and most close it long before that date |
+| **NQ** | The Nasdaq-100 futures contract (its full name is the E-mini Nasdaq-100), traded on the CME exchange in Chicago. Its price follows the 100 biggest companies on the Nasdaq stock market |
+| **One-minute bar** | One row of data for one minute: the first price (open), the highest (high), the lowest (low), the last (close), and how many contracts traded (volume). A chart's candles are drawn from bars |
+| **Session** | A stretch of the trading day with a name, like the New York session (09:30 to 16:00 New York time). NQ trades almost 23 hours a day, Sunday evening to Friday afternoon |
+| **Roll** | Each NQ contract expires four times a year. The roll is when traders move from the old contract to the next one |
+| **Sim** (simulation) | Practice trading with fake money on real prices. Like a flight simulator |
+| **Prop firm** | A company that lets you trade its money after you pass a test, for a fee. You keep part of what you make |
+| **Eval** (evaluation) | That test: a set of rules (how much you may lose, by when) you must follow to pass |
+
+**Quick check.** Cover the habit list. The AI says "Done!" but you're not sure it worked. What do you do? (Run the
+episode's **Check it worked** list, and ask the AI how you can see it for yourself.)
 
 ## Your first step: build your plan (10 minutes, installs nothing)
 
