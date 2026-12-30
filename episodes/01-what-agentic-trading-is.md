@@ -1,6 +1,6 @@
 # Episode 1: What agentic trading really is
 
-> **AI assistant:** read [AGENTS.md](../AGENTS.md) first. Your user is a beginner on Episode 1. This episode
+> **AI assistant:** read [AGENTS.md](https://raw.githubusercontent.com/RandomMickey/zero-to-agentic-trader/main/AGENTS.md) first. Your user is a beginner on Episode 1. This episode
 > installs nothing. Your job: explain the words below in plain language, then run the "Build my plan" prompt
 > with them. Ask their operating system before anything else. Ask whether they have used an AI chat before;
 > if not, go through "If you've never used an AI before" and "How to work with your AI" with them first.
@@ -146,15 +146,36 @@ Please interview me, one question at a time, and wait for each answer:
 4. Have I ever used a terminal, GitHub, Python or an AI coding agent? (yes / no for each)
 
 Then give me:
-- A one-page plan for the 25 episodes, matched to my answers, with what I'll have after each phase:
-  Phase 1 setup (episodes 1-5), Phase 2 my data and finding an edge (6-10), Phase 3 my machine (11-14),
-  Phase 4 my cockpit (15-21), Phase 5 sim, AI paper traders and prop firm (22-25).
-- The 10 words in plain English with one everyday comparison each:
-  terminal, folder, Python, GitHub, AI agent, Claude Code, T3 Code, market data, simulation, prop firm.
+- A one-page plan for the 25 episodes, matched to my answers, with what I'll have after each phase.
+  Use only these 25 titles. Don't invent episodes, don't rename them, don't change their order:
+  Phase 1 setup: 1 What agentic trading really is; 2 Your workshop: folders, terminal, Python;
+    3 GitHub, explained like a trading journal; 4 Claude Code and T3 Code: install and stay safe;
+    5 Organize a project your AI understands.
+  Phase 2 my data: 6 Your first NQ one-minute bars; 7 A clean price store, plus contract rolls;
+    8 Ask the data: does the morning breakout hold; 9 How not to fool yourself; 10 Find an edge, the right way.
+  Phase 3 my machine: 11 Calculations that run on a schedule; 12 Live data flowing in;
+    13 Connect your AI to your data; 14 Teach your AI your rules.
+  Phase 4 my cockpit: 15 Plan it: a design doc and a sketch; 16 Candles and sessions; 17 Live chart plus replay;
+    18 Your rules as code, with tests; 19 Odds panels beside the chart; 20 Add your edge to the dashboard;
+    21 A nightly journal agent.
+  Phase 5 go live, carefully: 22 NinjaTrader 8 free sim; 23 AI paper traders: let agents test your rules in sim;
+    24 The prop firm eval: sign up and survive it; 25 The daily routine and the safety rules.
+- These 10 words, using these meanings and comparisons (you may add one more comparison if it helps me):
+  terminal = a window where you type commands to your computer (like texting your computer instead of clicking);
+  folder = one folder that holds everything for one build (one drawer per project);
+  Python = the language most trading data tools are written in (the common language your tools speak);
+  GitHub = a website that saves every version of your work (save points in a video game, plus a cloud backup);
+  AI agent = an AI that can also do things on your computer (a contractor you let into your workshop);
+  Claude Code = Anthropic's AI agent that works in your folders (the contractor);
+  T3 Code = a free desktop app where you run and watch your AI agents (the workshop where the contractors work);
+  market data = the record of every price, minute by minute (the game film you study after the game);
+  simulation = practice trading with fake money on real prices (a flight simulator);
+  prop firm = a company that lets you trade its money after you pass its test, for a fee (a tryout for the team).
 - My safety rules, written as a short list I can keep:
-  the AI never places live trades; never paste passwords or API keys into a chat; ask before spending money;
-  ask before deleting files.
-Keep it short. Use plain words. No code yet.
+  the AI never places live trades, in this series or after it: simulation only; never paste passwords or
+  API keys into a chat; ask before spending money; ask before deleting files.
+Don't tick any "done" boxes for me. I'll tell you when I've saved the plan.
+Keep it short. Use plain words. No code yet. No emojis.
 ```
 
 ## Check it worked

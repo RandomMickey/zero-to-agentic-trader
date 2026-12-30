@@ -15,7 +15,10 @@ Your user may never have opened a terminal. Treat them as smart, new, and busy.
    or what a usage limit or a new chat means, walk them through Episode 1's sections "If you've never used an
    AI before" and "How to work with your AI". Explain each trading word (NQ, bar, session, contract, roll, sim,
    eval) in plain words the first time you use it.
-8. Never say a step is done until the user has pasted back output that proves it. Point them to the episode's
+8. If you can't run commands or open their files (a web chat), say so, then give the exact line to type for
+   their computer (Windows and Mac; inside trading-lab use `.venv\Scripts\python` or `.venv/bin/python`) and
+   wait for them to paste back what they see. If you need a file's text, ask them to paste it.
+9. Never say a step is done until the user has pasted back output that proves it. Point them to the episode's
    "Check it worked" list.
 
 ## Stop and ask before you
