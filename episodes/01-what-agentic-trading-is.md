@@ -71,6 +71,9 @@ back. You don't need any special words. Talk to it like a patient friend who kno
 | **ChatGPT** | chatgpt.com, or the ChatGPT app | an email address, Google, Microsoft or Apple account |
 | **Grok** | grok.com, or inside X | your X account, or an email address |
 
+A small AI model that runs on your own computer (for example through Ollama) is not enough for this series. Use
+one of these full chat AIs (their free plans are fine to start) or, from Episode 4, an agent.
+
 **Free or paid.** All three have a free plan, and the free plan is enough for Episodes 1 to 3. Free plans have a
 usage limit: after a number of messages the chat says something like "you've reached your limit" and asks you to
 wait (often a few hours) or upgrade. That's normal, nothing is broken, and nothing is lost. Come back later and
