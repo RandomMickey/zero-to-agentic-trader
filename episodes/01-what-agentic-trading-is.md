@@ -2,10 +2,16 @@
 
 > **AI assistant:** read [AGENTS.md](https://raw.githubusercontent.com/RandomMickey/zero-to-agentic-trader/main/AGENTS.md) first. Your user is a beginner on Episode 1. This episode
 > installs nothing. Your job: explain the words below in plain language, then run the "Build my plan" prompt
-> with them. Ask their operating system before anything else. Ask whether they have used an AI chat before;
+> with them. Ask their operating system before anything else, then ask the opening guess (top of "The short
+> version") and wait for their answer before you go on. Ask whether they have used an AI chat before;
 > if not, go through "If you've never used an AI before" and "How to work with your AI" with them first.
+> When they answer a quiz question, say the answer to their guess plainly: "your guess was X; the real answer
+> is Y, because ...". Never leave it implied.
 
 ## The short version
+
+Guess first. We built the first version of our own trading screen with an AI agent. How many lines of its code
+did we type ourselves: most of them, about half, or none? Write your guess down and hold it.
 
 Most traders think an AI will pick their trades, and that they need to be a programmer to use one.
 Both are wrong.
@@ -14,8 +20,9 @@ An AI agent is staff. You are the commander. The staff does the work that eats y
 computer, getting the data, testing an idea, writing the journal. The commander makes every decision, and
 places every trade.
 
-We built the first version of our own trading screen this way in 22 minutes. We didn't write the code. We wrote
-one page that said what we wanted, then said yes or no to what the agent built.
+The answer to the guess: none. We built the first version of our own trading screen this way in 22 minutes, and
+we didn't type a line of its code. We wrote one page that said what we wanted, then said yes or no to what the
+agent built.
 
 ## The words you'll hear in this series
 
@@ -78,8 +85,10 @@ one of these full chat AIs (their free plans are fine to start) or, from Episode
 usage limit: after a number of messages the chat says something like "you've reached your limit" and asks you to
 wait (often a few hours) or upgrade. That's normal, nothing is broken, and nothing is lost. Come back later and
 carry on. Paid plans give you more messages. From Episode 4 on, one tool (Claude Code) needs a paid Claude plan,
-and that episode always gives a free route too. Check each company's own pricing page; prices change and we don't
-quote them. Never pay for anything because an AI told you to.
+and that episode always gives a free route too. In our runs, one big episode with an agent used about $0.30 to
+$3 of usage per session, counted at API prices. The cockpit episodes are the biggest (up to about 5 million
+tokens). On a monthly plan it comes out of your usage limit instead, and limits vary by plan. Check each company's own pricing page for the plans themselves; they change. Never pay for
+anything because an AI told you to.
 
 **Signing up.** Go to the website, click **Sign up**, and follow the screens. You type your password only on that
 company's own website, never into a chat.
@@ -88,8 +97,8 @@ company's own website, never into a chat.
 
 | Word | What it means |
 |---|---|
-| **Prompt** | The message you send to the AI. In this series, the grey boxes are prompts we wrote for you |
-| **Paste this prompt** | Copy the text in a grey box, click in the AI's message box, paste it, press Enter |
+| **Prompt** | The message you send to the AI. In this series, the gray boxes are prompts we wrote for you |
+| **Paste this prompt** | Copy the text in a gray box, click in the AI's message box, paste it, press Enter |
 | **Copy a box** | Hover over the box: on GitHub a small copy button (two squares) appears at its top right. Click it. Or drag your mouse over all the text and press Ctrl + C (Windows) or Command + C (Mac). Paste is Ctrl + V or Command + V |
 | **[Square brackets]** | A blank for you to fill in. `[Windows / Mac]` means: delete that and type Windows or Mac |
 | **File path** | A file's address on your computer, folder by folder. `Documents/trading-lab/plan/my-plan.txt` means: the file `my-plan.txt`, in the `plan` folder, in `trading-lab`, in `Documents`. Windows writes the slashes the other way (`Documents\trading-lab`); both mean the same place |
@@ -158,7 +167,7 @@ Then give me:
     8 Ask the data: does the morning breakout hold; 9 How not to fool yourself; 10 Find an edge, the right way.
   Phase 3 my machine: 11 Calculations that run on a schedule; 12 Live data flowing in;
     13 Connect your AI to your data; 14 Teach your AI your rules.
-  Phase 4 my cockpit: 15 Plan it: a design doc and a sketch; 16 Candles and sessions; 17 Live chart plus replay;
+  Phase 4 my cockpit: 15 Plan your cockpit; 16 Candles and sessions; 17 Live chart plus replay;
     18 Your rules as code, with tests; 19 Odds panels beside the chart; 20 Add your edge to the dashboard;
     21 A nightly journal agent.
   Phase 5 go live, carefully: 22 NinjaTrader 8 free sim; 23 AI paper traders: let agents test your rules in sim;
@@ -204,7 +213,9 @@ Then ask your AI: *"Quiz me on the 10 words, one at a time."*
 
 ## Prove it yourself
 
-Homework, 10 minutes tonight: save your plan and safety rules somewhere you'll see them: a note on your phone, or printed next to your screen.
+Homework, 10 minutes tonight: save your plan and safety rules as text you can copy on the computer you'll use.
+In Episode 2 you paste them into a file, so keep the chat, or copy the answer into a note or an email to yourself.
+Print a copy for next to your screen too, if you like.
 Tomorrow, in Episode 2, you'll build the first folder of your workshop and put this plan inside it.
 
 ---

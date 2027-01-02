@@ -1,5 +1,7 @@
 # Zero to Agentic Trader
 
+<p align="center"><img src="https://raw.githubusercontent.com/RandomMickey/RandomMickey/main/assets/series.svg" width="100%" alt="Zero to Agentic Trader. Free series, January 1-25, 2027, 7:30 PM ET."></p>
+
 A free, open-source series by [The Daily Profiler](https://www.thedailyprofiler.com) (@DailyProfilerCo on X).
 25 episodes, one a day, from never opening a terminal to your own AI research setup, your own market data,
 and your own trading cockpit, built with an AI agent while you keep every decision.
@@ -31,7 +33,7 @@ AI assistants: start with [AGENTS.md](AGENTS.md).
 14. Teach your AI your rules
 
 **Phase 4: Your cockpit**
-15. Plan it: a design doc and a sketch
+15. Plan your cockpit
 16. Candles and sessions
 17. Live chart plus replay
 18. Your rules as code, with tests
